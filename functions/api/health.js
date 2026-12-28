@@ -1,0 +1,1 @@
+export async function onRequestGet({env}){return Response.json({ok:true,aiConfigured:Boolean(env.OPENAI_API_KEY),model:env.OPENAI_MODEL||'gpt-6.3-astra'},{headers:{'Cache-Control':'no-store'}})}
