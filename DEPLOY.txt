@@ -1,0 +1,13 @@
+CLOUDFLARE PAGES SETTINGS
+Framework preset: None
+Production branch: main
+Build command: exit 0
+Build output directory: /
+
+After first deploy:
+Settings -> Variables and Secrets -> Add encrypted secret
+Name: OPENAI_API_KEY
+Value: your OpenAI API key (keep private; never commit it to GitHub)
+Optional variable: OPENAI_MODEL = a model enabled for your OpenAI API account
+Save and trigger a new deployment. Test /api/health and then the AI tutor.
+Add rate limiting / abuse protection before public promotion.
